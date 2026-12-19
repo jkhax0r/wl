@@ -1,7 +1,6 @@
 
 #yts.mx
 yts.mx
-13.32.45.35
 
 #updates.safing.io
 updates.safing.io
